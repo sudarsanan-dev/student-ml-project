@@ -1,20 +1,43 @@
-# Student Marks Prediction (Machine Learning)
+# 🎓 Student Marks Prediction
 
-This project predicts student marks based on study hours, sleep hours, and social media usage using Linear Regression.
+A simple machine learning web app that predicts student marks based on:
+- Study hours
+- Sleep hours
+- Social media usage
 
-## Features
-- Data preprocessing using pandas
-- Machine learning model using scikit-learn
-- Model evaluation using Mean Absolute Error
-- Data visualization using matplotlib
 
-## Tech Stack
+
+## 🌐 Live Demo
+https://student-ml-project-marks-predictor.streamlit.app/
+
+
+
+## 🚀 Features
+- Predicts marks using Linear Regression
+- Interactive sliders using Streamlit
+- Real-time prediction output
+
+
+
+## 🧠 Tech Stack
 - Python
 - Pandas
 - Scikit-learn
-- Matplotlib
+- Streamlit
 
-## Output
-- Predicted Marks
-- Error value
-- Graph visualization
+
+
+## 📂 Files
+- student.py → ML model
+- app.py → Web app
+- requirements.txt
+
+
+
+## ▶️ Run Locally
+
+```bash
+git clone https://github.com/sudarsanan-dev/student-ml-project.git
+cd student-ml-project
+pip install -r requirements.txt
+streamlit run app.py
